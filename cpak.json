@@ -4,7 +4,7 @@
   "name": "Podman Desktop",
   "description": "Manage containers from a desktop interface.",
   "version": "1.29.3",
-  "image": "ghcr.io/containerpak/podman-desktop@sha256:88124489277d9e647284620725d8b639429fc54b4468293fa53b56dda38fe1b2",
+  "image": "ghcr.io/containerpak/podman-desktop@sha256:ac0ed47fd269aae8414b63be2a7e2e1bafdea25a059058f4e1494f131fef4c68",
   "binaries": [
     "/usr/bin/podman-desktop"
   ],
